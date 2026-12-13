@@ -16,7 +16,7 @@ navbar:
     - text: "Presentations"
       href: Presentations.html
     - text: "Professional Activities"
-      href: professional.html
+      href: Professional.html
 
   right:
     - text: "CV"
