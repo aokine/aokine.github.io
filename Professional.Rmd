@@ -1,23 +1,166 @@
+
 ---
-title: "Professional Development"
-output: html_document
+title: "Professional Activities"
+output:
+  html_document:
+    toc: false
 ---
 
-* Passed FSA Exam (Introduction to General Insurance), May 24, 2023.
-* Received the ASA – Associate of the Society of Actuaries Designation, 2021
-* Attended an Associateship Professionalism course (online), 2021
-* Successfully passed the eight online FAP Modules and Assessments and Predictive Analytics Exam, 2020-2021
-* Passed the five preliminary exams FM, P, MFE, MLC, and C, 2011-2014
-* Satisfied the 3 VEE credits in Finance, Statistics and Economics, 2013
+My professional activities encompass academic leadership,
+actuarial education, professional service, educational
+consulting, and contributions to the actuarial profession.
 
+***
 
+## Actuarial Credentials
 
+**Associate of the Society of Actuaries (ASA)**
 
+Society of Actuaries | December 2021
 
-**Professional Societies affiliations**:
+**Fellowship-Level Examinations**
 
-* ASA: Associate with the Society of Actuaries (2022 -present)
-* Member of the International Association of Black Actuaries (2013 – present)
+* Introduction to General Insurance (Passed, May 2023)
 
+***
 
-* * *
+## Academic Leadership
+
+### Appalachian State University
+
+**Director, Actuarial Science Program** | July 2025–Present
+
+Provide leadership in actuarial science education,
+curriculum development, program assessment, student
+professional development, and industry engagement.
+
+**Chair, Program Assessment Committee (Actuarial Science)**
+| 2025–Present
+
+***
+
+## Professional Service
+
+**Project Lead, ASTIN Academy** | 2026
+
+International Actuarial Association (IAA)
+
+Led the development of a global repository of freely
+accessible actuarial educational resources, including
+textbooks, lecture notes, datasets, and tutorials.
+
+[ASTIN Free Educational Resources](https://openacttexts.github.io/LDAVer2/ASTINFreeResources.html)
+
+**Conference Session Chair** | 2026
+
+61st Actuarial Research Conference
+
+* Loss Reserving and Ratemaking
+
+**Member, Thought Leadership Committee** | 2025–Present
+
+International Association of Black Actuaries (IABA)
+
+**Presenter, Actuarial Faculty Development Program**
+| 2024–2025
+
+ACTEX and UNDP-Milliman Global Actuarial Initiative (GAIN)
+
+**Actuarial Science Curriculum Reviewer** | 2024
+
+Kwame Nkrumah University of Science and Technology (KNUST),
+Ghana.
+
+**Contributor, Loss Data Analytics Online Textbook** | 2023
+
+**Contributor, Loss Data Analytics Short Course** | 2021
+
+***
+
+## Professional and Educational Consulting
+
+### ACTEX Publications
+
+**Collaborator, Guided Online Actuarial Learning (GOAL)**
+| 2023–Present
+
+Contribute to the development of actuarial examination
+preparation resources.
+
+### Consortium for Mathematics and its Applications (COMAP)
+
+**Mathematical Modeling Competition Grader and Final Judge**
+| 2024–2026
+
+Evaluated submissions for the Interdisciplinary Contest
+in Modeling (ICM), including final-round judging.
+
+***
+
+## Journal Refereeing
+
+* Insurance: Mathematics and Economics (2025–Present)
+* ASTIN Bulletin: The Journal of the International
+  Actuarial Association (2020–Present)
+* North American Actuarial Journal (2020–Present)
+* Variance (2020–Present)
+* African Journal of Mathematics and Computer Science
+  Research (2020–2023)
+
+***
+
+## Selected Academic Service
+
+### Departmental Service
+
+* Chair, Program Assessment Committee
+  (Actuarial Science), 2025–Present.
+* Member, Program Assessment Committee
+  (Actuarial Science), 2021–2025.
+* Member and Organizer, Student Research Day Committee,
+  2022–Present.
+* Member, Actuarial Science Search Committee, 2023–2024.
+* Member, PCR Response Coordination Committee, 2022.
+* Member, Promotion and Tenure Document Integration
+  Committee, 2020–2021.
+* Volunteer, AppState Open House, 2020–Present.
+
+### University Service
+
+* Mathematics Department Coordinator, NSF-Supported
+  Louis Stokes Alliance for Minority Participation
+  (LSAMP) Program, 2023–2025.
+* Member, Academic Policies and Procedures Committee
+  (Undergraduate), 2023–2024.
+* Second Reader, Honors Thesis, 2022–2023.
+* Collaborator, Fulbright Teaching Achievement and
+  Excellence (TEA) Program, 2022.
+* Volunteer, Common Reading and Welcome to App, 2022.
+
+***
+
+## Honors and Awards
+
+**Best Paper Award** | 2020
+
+ASTIN Colloquium, International Actuarial Association.
+
+**James C. Hickman Scholar Award** | 2016–2019
+
+Society of Actuaries.
+
+**Best Paper Award** | 2015
+
+Journal of Insurance Issues Research Awards:
+Catastrophe, Weather, and Insurance.
+
+***
+
+## Professional Affiliations
+
+* [Society of Actuaries (SOA)](https://www.soa.org/),
+  2021–Present.
+* [International Association of Black Actuaries (IABA)](https://www.blackactuaries.org/),
+  2013–Present.
+
+***

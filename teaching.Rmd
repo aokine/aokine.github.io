@@ -1,27 +1,88 @@
+
 ---
 title: "Teaching"
-output: html_document
+output:
+  html_document:
+    toc: false
 ---
 
-<i class="glyphicon glyphicon-star"></i> This page shows courses taught from Fall 2020 forward. <i class="glyphicon glyphicon-thumbs-up"></i>
+My teaching interests span actuarial science, statistics,
+data science, and mathematics.
 
+My approach to teaching emphasizes conceptual understanding,
+practical applications, and the development of analytical
+and problem-solving skills. I strive to connect mathematical
+and statistical theory with real-world problems through
+computational tools, data analysis, and applied examples.
 
-## Classes
+***
 
-* STT 4840: Regression and Time Series Forecasting 
-* STT 3850: Statistical Data Analysis 
-* STT 3851: Statistical Learning 1
-* STT 2860: Intro to Data Management and Visualization
-* STT 2810: Intro to Statistics
-* STT 2820: Reasoning with Statistics 
-* MAT 3330: Financial Mathematics 
-* MAT 3340: Actuarial Models (Long Term)
-* MAT 3345: Actuarial Models (Short Term)
-* MAT 3251: Problems in Probability
-* MAT 1110: Calculus 1
+## Appalachian State University
 
+**Department of Mathematical Sciences | 2020–Present**
 
+### Actuarial Science
 
+* Financial Mathematics (SOA Exam FM)
+* Problems in Financial Mathematics (SOA Exam FM Preparation)
+* Problems in Probability (SOA Exam P Preparation)
+* Long-Term Actuarial Models
+* Short-Term Actuarial Models
 
+### Statistics and Data Science
 
-* * *
+* Introduction to Statistics
+* Reasoning with Statistics
+* Introduction to Data Management and Visualization
+* Statistical Data Analysis
+* Statistical Learning
+* Regression and Time Series Forecasting
+
+### Mathematics
+
+* Fundamentals of Probability (SOA Exam P)
+* Calculus I
+
+***
+
+## University of Wisconsin–Madison
+
+**Wisconsin School of Business | 2015–2020**
+
+### Instructor
+
+* Probability (SOA Exam P Preparation)
+
+### Teaching Assistant
+
+* Business Analytics
+* Loss Models
+
+***
+
+## Teaching and Educational Interests
+
+My broader teaching and educational interests include:
+
+* Integrating programming and computational tools into
+  actuarial and statistical education.
+* Developing open-access educational resources.
+* Connecting mathematical theory with practical applications.
+* Preparing students for actuarial professional examinations.
+* Promoting experiential learning through data analysis
+  and real-world projects.
+* Supporting undergraduate research and student professional
+  development.
+
+***
+
+## Educational Resources
+
+I develop and contribute to educational materials and
+software that support teaching and learning in actuarial
+science and statistics.
+
+Visit my [Resources](resources.html) page for textbooks,
+open educational materials, and actuarial software.
+
+***

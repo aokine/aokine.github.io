@@ -1,42 +1,109 @@
+
 ---
 title: "Resources"
-output: 
+output:
   html_document:
     toc: false
-    toc_float:
-      collapsed: false
 ---
 
+This page provides access to educational resources, textbooks,
+and software that I have developed or contributed to in support
+of actuarial science, statistics, and risk modeling.
 
-### FREE educational resources
+***
 
-ASTIN Academy provides high-quality educational materials in non-life insurance free of charge to aspiring actuaries around the world. As a new initiative, it has curated and published a list of freely accessible resources in actuarial science, including books, lecture notes, tutorials, datasets, videos, and other educational materials. This list was compiled by Nii Okine and Elizabeth Baafi.
-To view the list, [click here](https://openacttexts.github.io/LDAVer2/ASTINFreeResources.html).
+## ASTIN Academy Free Educational Resources
 
+A collection of freely accessible educational materials
+for students, educators, researchers, and practicing actuaries.
 
-*** 
+The resources cover several areas, including:
 
-### mqriskR
+* Actuarial science and insurance
+* Probability and mathematical statistics
+* Financial mathematics
+* Loss reserving and insurance ratemaking
+* Statistical modeling and predictive analytics
+* Programming and statistical software
+* Actuarial and insurance datasets
 
-<!-- badges: start -->
+This initiative is part of ASTIN Academy of the
+International Actuarial Association (IAA).
+
+**Compiled by:** Nii Okine and Elizabeth Baafi.
+
+[Access the ASTIN Free Resources Portal](https://openacttexts.github.io/LDAVer2/ASTINFreeResources.html)
+
+***
+
+## Actuarial Software
+
+### mqriskR: Actuarial Risk Modeling and Life Contingencies
+
 [![CRAN status](https://www.r-pkg.org/badges/version/mqriskR)](https://CRAN.R-project.org/package=mqriskR)
-<!-- badges: end -->
 
+`mqriskR` is an open-source R package designed to support
+actuarial education and quantitative risk modeling,
+with an emphasis on life contingencies.
 
+The package provides computational tools for actuarial
+calculations and supports learning through reproducible
+examples, documentation, and tutorials.
 
+It also serves as a computational companion to
+*Models for Quantifying Risk*, Seventh Edition.
 
-`mqriskR` provides functions for actuarial risk modeling, including survival models, life annuities, multiple-decrement models, and mortality improvement projections, using standard actuarial notation.
+To install the package from CRAN:
 
-The package is designed to support teaching, exam preparation, and reproducible actuarial analysis.
+```{r, eval=FALSE}
+install.packages("mqriskR")
+```
 
-Full function documentation is available on the pkgdown site:
+**Package resources:**
 
-<https://aokine.github.io/mqriskR/>
+* [Package Website and Documentation](https://aokine.github.io/mqriskR/)
+* [CRAN Package Page](https://CRAN.R-project.org/package=mqriskR)
+* [GitHub Repository](https://github.com/aokine/mqriskR)
 
+***
 
-* * *
+## Textbooks and Learning Materials
 
+### Models for Quantifying Risk (Seventh Edition)
 
+Stephen J. Camilli, Ian G. Duncan, Richard L. London,
+and A. Nii-Armah Okine.
 
+Published by ACTEX Learning (forthcoming).
 
+The textbook provides a foundation in actuarial risk
+modeling and life contingencies, with applications to
+insurance and actuarial practice.
 
+The seventh edition incorporates R-based computational
+examples supported by the `mqriskR` package.
+
+[ACTEX Learning](https://www.actexlearning.com/) |
+[Companion R Package](https://aokine.github.io/mqriskR/)
+
+### Loss Data Analytics
+
+An open-access textbook covering statistical and actuarial
+methods for analyzing insurance loss data.
+
+My contributions include chapters on dependence modeling
+and quantifying dependence.
+
+* [Second Edition (2023)](https://openacttextdev.github.io/LDA_Ed2/)
+* [First Edition (2019)](https://openacttexts.github.io/Loss-Data-Analytics/)
+
+### Loss Data Analytics: Short Course
+
+An open-access learning resource introducing statistical
+methods for insurance loss data analysis.
+
+My contributions include materials on modeling loss severity.
+
+[Access the Short Course](https://openacttextdev.github.io/LDACourse1/)
+
+***
